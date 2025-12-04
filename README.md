@@ -39,13 +39,13 @@ pip install opencv-python numpy azure-ai-projects azure-identity azure-cognitive
 
 1. Go to [Azure Portal](https://portal.azure.com)
 2. Search for "Azure AI Studio" and open it
-3. Create a new project (e.g., "mazebot-project")
+3. Create a new project 
 
 #### Get Project Endpoint
 
 In Azure AI Studio:
 - Go to Management → Project details
-- Copy the endpoint URL (e.g., `https://mazebot.services.ai.azure.com/api/projects/mazebot-project`)
+- Copy the endpoint URL 
 
 #### Create Azure AI Agent
 
@@ -54,7 +54,7 @@ In Azure AI Studio:
 3. Choose a model (GPT-4, GPT-4o, etc.)
 4. Paste the system instructions (see below)
 5. Save the agent
-6. Copy the Agent ID (e.g., `asst_s5es5iZBZJvIoEFQax0jy5Je`)
+6. Copy the Agent ID
 
 #### System Instructions for Agent
 
